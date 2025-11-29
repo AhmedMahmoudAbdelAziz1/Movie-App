@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie App</title>
+    <link rel="icon" href="./image/logo.png">
+    <!-- ! google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- ! font awesome  -->
+    <link rel="stylesheet" href="./css/all.min.css">
+    <!-- ! bootstrap style sheet -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- ! main style sheet -->
+    <link rel="stylesheet" href="./css/master.css">
+    <!-- ! media style sheet  -->
+    <link rel="stylesheet" href="./css/media.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+</head>
+
+<body>
+    <main class="position-relative ">
+        <nav class="sideNavdar start-0 top-0 position-fixed vh-100 ">
+            <div class="list overflow-hidden">
+                <ul>
+                    <li><a href="#" attr="">Now Playing</a></li>
+                    <li><a href="#" attr="">Popular</a></li>
+                    <li><a href="#" attr="">Top Rated</a></li>
+                    <li><a href="#" attr="">Trending</a></li>
+                    <li><a href="#" attr="">upcoming</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+
+                </ul>
+            </div>
+            <div class="data">
+                <div class="socialData">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-solid fa-globe "></i></a>
+                </div>
+                <p class="pt-3">Copyright © 2022 All Rights Reserved. <br>Created by <a href='#'
+                        class="linkDanger">Ahmed Mahmoud</a></p>
+            </div>
+        </nav>
+        <nav class="navdar start-0 top-0 position-fixed vh-100 z-3 ">
+            <div class="nav-logo position-absolute top-0"><img src="./image/logo.png" alt="imageLogo"></div>
+            <div class="nav-menu position-absolute top-50 start-50"><i class="fa-solid fa-align-justify "></i>
+            </div>
+            <div class="nav-icons position-absolute start-50"><i class="fa-solid fa-globe text-black"></i>
+                <i class="fa-solid fa-share-nodes text-black"></i>
+            </div>
+        </nav>
+        <section>
+            <div class="home container py-5 mx-auto  min-vh-100">
+                <input type="search"
+                    class="search form-control w-50 mx-auto rounded-5 bg-transparent border border-2 border-white"
+                    placeholder="Search">
+                <div class="row mt-3 g-4 text-white" id="cardContainer">
+
+
+
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="contact container mx-auto">
+                <h2 class="mb-2">Contact US</h2>
+                <form action="">
+                    <div class="row">
+                        <div class="col-md-6"><input type="text" id="Name" maxlength="37"
+                                class="form-control mt-4 bg-transparent  border-0 border-1 border-bottom border-white"
+                                placeholder="Enter Your Name">
+                            <span class="error mt-3 invisible animate__animated">Invalid Name , only Characters
+                                allowed</span>
+                        </div>
+                        <div class="col-md-6"><input type="email" id="Email"
+                                class="form-control mt-4 bg-transparent border-0 border-1  border-bottom border-white"
+                                placeholder="Enter Your Email">
+                            <span class="error mt-3 invisible animate__animated">Invalid Email , try
+                                example@domain.com</span>
+                        </div>
+                        <div class="col-md-6"><input type="number" id="Phone"
+                                class="form-control mt-4 bg-transparent  border-0 border-1 border-bottom border-white"
+                                placeholder="Enter Your Phone">
+                            <span class="error mt-3 invisible animate__animated">Invalid Phone Number</span>
+                        </div>
+                        <div class="col-md-6"><input type="number" id="Age"
+                                class="form-control mt-4 bg-transparent  border-0 border-1 border-bottom border-white"
+                                placeholder="Enter Your Age">
+                            <span class="error mt-3 invisible animate__animated">Your age must be over 16+</span>
+                        </div>
+                        <div class="firstPassword col-md-6 position-relative"><input type="password" id="Password"
+                                class="form-control mt-4 bg-transparent  border-0 border-1 border-bottom border-white"
+                                placeholder="Enter Your Password">
+                            <span class="error mt-3 invisible animate__animated">password must contain numbers & letters
+                                at least 8
+                                character</span>
+                            <div class="show position-absolute"><i class="see fa-solid fa-eye"></i></div>
+                        </div>
+                        <div class="col-md-6"><input type="password" id="Password2"
+                                class="form-control mt-4 bg-transparent border-0 border-1  border-bottom border-white"
+                                placeholder="ReEnter password"><span
+                                class="error mt-3 invisible animate__animated">Password not
+                                match</span> </div>
+                        <div class="button1 col-12 mt-4"><button
+                                class="button animate__animated btn btn-outline-dark mb-3" type="submit">Submit</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+        <div class="up position-fixed "><a href="#"><i class="fa-solid fa-arrow-up"></i></a></div>
+    </main>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
